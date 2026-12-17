@@ -1,0 +1,10 @@
+[
+  {"proveedor": "Sony Music", "codigo": "P001", "nombre": "Disco Vinilo Rock", "precio": 25.50, "stock": 10, "fechaIngreso": "2026-11-01"},
+  {"proveedor": "Universal", "codigo": "P002", "nombre": "Disco Vinilo Blues", "precio": 35.50, "stock": 5, "fechaIngreso": "2026-11-15"},
+  {"proveedor": "Warner", "codigo": "P003", "nombre": "Disco Vinilo Jazz", "precio": 30.50, "stock": 8, "fechaIngreso": "2026-12-01"},
+  {"proveedor": "Yamaha", "codigo": "P004", "nombre": "Guitarra Acustica", "precio": "abc", "stock": 3, "fechaIngreso": "2026-12-05"},
+  {"proveedor": "Fender", "codigo": "P005", "nombre": "Cuerdas de Guitarra", "precio": 12.00, "stock": -4, "fechaIngreso": "2026-12-05"},
+  {"proveedor": "Casio", "codigo": "P006", "nombre": "Teclado Digital", "precio": 120.00, "stock": 2, "fechaIngreso": "05/12/2026"},
+  {"proveedor": "", "codigo": "P007", "nombre": "Bajo Electrico", "precio": 250.00, "stock": 1, "fechaIngreso": "2026-12-10"},
+  {"proveedor": "Ibanez", "codigo": "P008", "nombre": "Bateria Compacta"}
+]

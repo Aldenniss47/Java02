@@ -1,0 +1,10 @@
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\App.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\aplicacion\ProductoServicio.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\aplicacion\ResultadoCarga.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\dominio\LectorProductos.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\dominio\Producto.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\dominio\ValidadorProducto.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\infraestructura\FabricaLector.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\infraestructura\ProductoJson.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\infraestructura\ProductoTxt.java
+C:\proyectos-maven\tiendamusica\src\main\java\com\tiendamusica\presentacion\Consola.java

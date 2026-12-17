@@ -1,0 +1,8 @@
+Sony Music;P001;Disco Vinilo Rock;25.50;10;2026-11-01
+Universal;P002;Disco Vinilo Blues;35.50;5;2026-11-15
+Warner;P003;Disco Vinilo Jazz;30.50;8;2026-12-01
+Yamaha;P004;Guitarra Acustica;abc;3;2026-12-05
+Fender;P005;Cuerdas de Guitarra;12.00;-4;2026-12-05
+Casio;P006;Teclado Digital;120.00;2;05/12/2026
+;P007;Bajo Electrico;250.00;1;2026-12-10
+Ibanez;P008;Bateria Compacta
